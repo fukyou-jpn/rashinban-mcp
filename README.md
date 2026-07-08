@@ -50,9 +50,21 @@ Rashinban for AI と連携するローカル MCP サーバーです。
 
 ```bash
 npm install
+```
 
-4.サーバーを起動します。
+4. サーバーを起動します。
+
+```bash
 node server.js
-Notes
+```
 
+## Notes
 config.json と michishirube.json は実行時データを含むため、Git管理しません。
+
+## Related Project
+
+This repository provides the local MCP server for **Rashinban for AI**.
+
+The Chrome extension is available here:
+
+https://github.com/fukyou-jpn/rashinban-for-ai
